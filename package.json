@@ -1,0 +1,38 @@
+{
+  "name": "picora",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "dotenv": "^8.2.0",
+    "framer-motion": "^14.14.0",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.84.0",
+    "node-fetch": "^3.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^4.3.5",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "sharp": "^0.35.6",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
